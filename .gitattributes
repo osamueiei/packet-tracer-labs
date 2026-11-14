@@ -1,0 +1,11 @@
+# Packet Tracer files are binary and must never be altered by Git.
+*.pka binary
+*.pkt binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+
+# Normalise text files
+*.md  text eol=lf
+*.txt text eol=lf
+*.cfg text eol=lf
