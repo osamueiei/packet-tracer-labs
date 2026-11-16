@@ -1,7 +1,10 @@
 # 4.1.1.8 – Using Traceroute to Discover the Network
 
+**Lab ID:** 1.1.1.8 (Cisco activity file: 4.1.1.8)\
 **Course:** CCNA 2 – Routing and Switching Essentials\
-**Tool:** Cisco Packet Tracer
+**Category:** Network Fundamentals\
+**Tool:** Cisco Packet Tracer\
+**Status:** Completed
 
 ### Overview
 
@@ -53,7 +56,7 @@ b2server.pt.pka       128.107.64.254
 | `64.104.222.4/30` | ISP-Tier3b Fa0/2 ↔ hop 4 | Connected route; far-end device unidentified |
 | `128.107.64.0/24` | Server network behind hop 4 | EIGRP route on ISP-Tier3b |
 
-The full activity topology (Branch, Central, Home Office, Internet, and Intranet) is shown in [`01-network-topology-overview.png`](screenshots/01-network-topology-overview.png). The routers at hops 2–4 do not appear as individual devices in that view.
+The full activity topology (Branch, Central, Home Office, Internet, and Intranet) is shown in [`01-network-topology-overview.png`](screenshot/01-network-topology-overview.png). The routers at hops 2–4 do not appear as individual devices in that view.
 
 ### Commands Used
 
@@ -145,14 +148,14 @@ R4 prefixes are inferred from the Sales PC mask and from routes on ISP-Tier3b. T
 
 ### Screenshots
 
-Evidence is stored in [`screenshots/`](screenshots/); see the [screenshot index](screenshots/README.md).
+Evidence is stored in [`screenshot/`](screenshot/); see the [screenshot index](screenshot/README.md).
 
 ### Lab Files
 
 | Path | Contents |
 |---|---|
 | `source/` | Original Cisco activity file `4.1.1.8 Packet Tracer - Using Traceroute to Discover the Network.pka`, unmodified. `.pka` files are excluded from Git by `.gitignore`. |
-| [`screenshots/`](screenshots/) | 16 Packet Tracer screenshots, numbered in workflow order |
+| [`screenshot/`](screenshot/) | 16 Packet Tracer screenshots, numbered in workflow order |
 
 Recorded SHA-256 of the original `.pka`:
 
