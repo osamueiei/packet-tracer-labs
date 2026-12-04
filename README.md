@@ -29,7 +29,7 @@ The lab inventory covers the following topics. Progress on each lab is tracked i
 
 ## Lab Progress
 
-**Completed:** 2 · **In Progress:** 1 · **Not Started:** 41 · **Total:** 44
+**Completed:** 3 · **In Progress:** 1 · **Not Started:** 40 · **Total:** 44
 
 Lab IDs follow the course curriculum numbering. Where the original Cisco activity file uses a different number, it is shown in brackets.
 
@@ -38,7 +38,7 @@ Lab IDs follow the course curriculum numbering. Where the original Cisco activit
 | 1.1.1.8 (file: 4.1.1.8) | [Using Traceroute to Discover the Network](ccna2-routing-switching/01-network-fundamentals/4.1.1.8-using-traceroute-to-discover-the-network/README.md) | Network Fundamentals | Completed |
 | 1.1.2.9 (file: 4.1.2.9) | [Documenting the Network](ccna2-routing-switching/01-network-fundamentals/4.1.2.9-documenting-the-network/README.md) | Network Fundamentals | In Progress |
 | 1.1.3.5 | [Configuring IPv4 and IPv6 Interfaces](ccna2-routing-switching/01-network-fundamentals/1.1.3.5-configuring-ipv4-and-ipv6-interfaces/README.md) | Network Fundamentals | Completed |
-| 1.1.4.5 | [Configuring and Verifying a Small Network](ccna2-routing-switching/01-network-fundamentals/1.1.4.5-configuring-and-verifying-a-small-network/README.md) | Network Fundamentals | Not Started |
+| 1.1.4.5 | [Configuring and Verifying a Small Network](ccna2-routing-switching/01-network-fundamentals/1.1.4.5-configuring-and-verifying-a-small-network/README.md) | Network Fundamentals | Completed |
 | 1.3.2.5 | [Investigating Directly Connected Routes](ccna2-routing-switching/02-routing/1.3.2.5-investigating-directly-connected-routes/README.md) | Routing | Not Started |
 | 2.2.2.4 | [Configuring IPv4 Static and Default Routes](ccna2-routing-switching/02-routing/2.2.2.4-configuring-ipv4-static-and-default-routes/README.md) | Routing | Not Started |
 | 2.2.4.4 | [Configuring IPv6 Static and Default Routes](ccna2-routing-switching/02-routing/2.2.4.4-configuring-ipv6-static-and-default-routes/README.md) | Routing | Not Started |
