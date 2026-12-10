@@ -110,11 +110,11 @@ After encryption, the same lines show a type 7 encrypted password:
 
 ```text
 line vty 0 4
- password 7 0822455D0A16
+ password 7 <redacted>
  login
  transport input telnet
 line vty 5 15
- password 7 0822455D0A16
+ password 7 <redacted>
  login
 ```
 
@@ -140,7 +140,7 @@ Password:
 | Test | Result | Evidence |
 |---|---|---|
 | Telnet from PC0 to `10.10.10.2` before SSH | Login and privileged EXEC access succeeded; configuration saved `[OK]` | **Verified** [04](screenshot/04-pc0-telnet-login-and-save-config.jpg) |
-| Passwords encrypted by `service password-encryption` | VTY passwords shown as `password 7 0822455D0A16` | **Verified** [06](screenshot/06-s1-running-config-encrypted-passwords.jpg) |
+| Passwords encrypted by `service password-encryption` | VTY passwords shown as `password 7 <redacted>` | **Verified** [06](screenshot/06-s1-running-config-encrypted-passwords.jpg) |
 | Telnet from PC0 after the change | The TCP connection opens, then is closed by the switch with no login prompt | **Verified** [07](screenshot/07-pc0-telnet-closed-and-ssh-login-attempt.jpg) |
 | `ssh -l administrator 10.10.10.2` | The switch returns a `Password:` prompt | **Verified** [07](screenshot/07-pc0-telnet-closed-and-ssh-login-attempt.jpg) |
 | Successful SSH login (`S1>` prompt over SSH) | – | **Not verified** |
@@ -174,7 +174,7 @@ Password:
 
 ![Running configuration with encrypted passwords](screenshot/06-s1-running-config-encrypted-passwords.jpg)
 
-*06 – `show running-config` after encryption: VTY passwords stored as `password 7 0822455D0A16`.*
+*06 – `show running-config` after encryption: VTY passwords stored as `password 7 <redacted>`.*
 
 ![Telnet closed and SSH login attempt](screenshot/07-pc0-telnet-closed-and-ssh-login-attempt.jpg)
 
