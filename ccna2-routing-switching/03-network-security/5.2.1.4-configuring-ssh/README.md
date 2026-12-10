@@ -1,5 +1,7 @@
 # 5.2.1.4 – Configuring SSH
 
+> **Security note:** Credentials shown in this lab (e.g. `cisco`) are default values from the Cisco Networking Academy activity, used only inside Packet Tracer. They are not real passwords.
+
 **Lab ID:** 5.2.1.4\
 **Course:** CCNA 2 – Routing and Switching Essentials\
 **Category:** Network Security\

@@ -125,6 +125,8 @@ packet-tracer-labs/
 3. Evidence lives in the lab's `screenshot/` folder. Configurations and notes are documented in the lab README.
 4. Documentation rules are described in [`docs/documentation-standard.md`](docs/documentation-standard.md).
 
+> **Security note:** Credentials shown in any lab (e.g. `cisco`) are default values from the Cisco Networking Academy activities, used only inside Packet Tracer. They are not real passwords.
+
 ## Author
 
 RBRU Routing & Switching Coursework
