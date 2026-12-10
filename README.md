@@ -29,7 +29,18 @@ The lab inventory covers the following topics. Progress on each lab is tracked i
 
 ## Lab Progress
 
-**Completed:** 3 · **In Progress:** 1 · **Not Started:** 40 · **Total:** 44
+**Completed 9 / 44**
+
+| Status | Labs |
+|---|---|
+| Completed | 9 |
+| In Progress | 1 |
+| Partially Documented | 1 |
+| Not Verified | 1 |
+| Not Started | 32 |
+| **Total** | **44** |
+
+> This repository is updated continuously during the course. A lab is marked **Completed** only when its README is backed by verified evidence; **Partially Documented** and **Not Verified** labs still lack key screenshots. Each lab's own README holds the authoritative status.
 
 Lab IDs follow the course curriculum numbering. Where the original Cisco activity file uses a different number, it is shown in brackets.
 
@@ -39,14 +50,14 @@ Lab IDs follow the course curriculum numbering. Where the original Cisco activit
 | 1.1.2.9 (file: 4.1.2.9) | [Documenting the Network](ccna2-routing-switching/01-network-fundamentals/4.1.2.9-documenting-the-network/README.md) | Network Fundamentals | In Progress |
 | 1.1.3.5 | [Configuring IPv4 and IPv6 Interfaces](ccna2-routing-switching/01-network-fundamentals/1.1.3.5-configuring-ipv4-and-ipv6-interfaces/README.md) | Network Fundamentals | Completed |
 | 1.1.4.5 | [Configuring and Verifying a Small Network](ccna2-routing-switching/01-network-fundamentals/1.1.4.5-configuring-and-verifying-a-small-network/README.md) | Network Fundamentals | Completed |
-| 1.3.2.5 | [Investigating Directly Connected Routes](ccna2-routing-switching/02-routing/1.3.2.5-investigating-directly-connected-routes/README.md) | Routing | Not Started |
-| 2.2.2.4 | [Configuring IPv4 Static and Default Routes](ccna2-routing-switching/02-routing/2.2.2.4-configuring-ipv4-static-and-default-routes/README.md) | Routing | Not Started |
-| 2.2.4.4 | [Configuring IPv6 Static and Default Routes](ccna2-routing-switching/02-routing/2.2.4.4-configuring-ipv6-static-and-default-routes/README.md) | Routing | Not Started |
-| 2.2.5.5 | [Configuring Floating Static Routes](ccna2-routing-switching/02-routing/2.2.5.5-configuring-floating-static-routes/README.md) | Routing | Not Started |
-| 2.3.2.3 | [Troubleshooting Static Routes](ccna2-routing-switching/02-routing/2.3.2.3-troubleshooting-static-routes/README.md) | Routing | Not Started |
-| 3.2.1.8 | [Configuring RIPv2](ccna2-routing-switching/02-routing/3.2.1.8-configuring-ripv2/README.md) | Routing | Not Started |
-| 5.2.1.4 | [Configuring SSH](ccna2-routing-switching/03-network-security/5.2.1.4-configuring-ssh/README.md) | Network Security | Not Started |
-| 5.2.2.7 | [Configuring Switch Port Security](ccna2-routing-switching/03-network-security/5.2.2.7-configuring-switch-port-security/README.md) | Network Security | Not Started |
+| 1.3.2.5 | [Investigating Directly Connected Routes](ccna2-routing-switching/02-routing/1.3.2.5-investigating-directly-connected-routes/README.md) | Routing | Completed |
+| 2.2.2.4 | [Configuring IPv4 Static and Default Routes](ccna2-routing-switching/02-routing/2.2.2.4-configuring-ipv4-static-and-default-routes/README.md) | Routing | Completed |
+| 2.2.4.4 | [Configuring IPv6 Static and Default Routes](ccna2-routing-switching/02-routing/2.2.4.4-configuring-ipv6-static-and-default-routes/README.md) | Routing | Completed |
+| 2.2.5.5 | [Configuring Floating Static Routes](ccna2-routing-switching/02-routing/2.2.5.5-configuring-floating-static-routes/README.md) | Routing | Completed |
+| 2.3.2.3 | [Troubleshooting Static Routes](ccna2-routing-switching/02-routing/2.3.2.3-troubleshooting-static-routes/README.md) | Routing | Completed |
+| 3.2.1.8 | [Configuring RIPv2](ccna2-routing-switching/02-routing/3.2.1.8-configuring-ripv2/README.md) | Routing | Not Verified |
+| 5.2.1.4 | [Configuring SSH](ccna2-routing-switching/03-network-security/5.2.1.4-configuring-ssh/README.md) | Network Security | Partially Documented |
+| 5.2.2.7 | [Configuring Switch Port Security](ccna2-routing-switching/03-network-security/5.2.2.7-configuring-switch-port-security/README.md) | Network Security | Completed |
 | 5.2.2.8 | [Troubleshooting Switch Port Security](ccna2-routing-switching/03-network-security/5.2.2.8-troubleshooting-switch-port-security/README.md) | Network Security | Not Started |
 | 5.3.1.2 | [Skills Integration Challenge](ccna2-routing-switching/03-network-security/5.3.1.2-skills-integration-challenge/README.md) | Network Security | Not Started |
 | 6.1.1.5 | [Who Hears the Broadcast](ccna2-routing-switching/04-switching-and-vlans/6.1.1.5-who-hears-the-broadcast/README.md) | Switching and VLANs | Not Started |
