@@ -29,16 +29,16 @@ The lab inventory covers the following topics. Progress on each lab is tracked i
 
 ## Lab Progress
 
-**Completed 25 / 44**
+**Completed 26 / 44**
 
 | Status | Labs |
 |---|---|
-| Completed | 25 |
+| Completed | 26 |
 | In Progress | 1 |
 | Partially Completed | 2 |
 | Partially Documented | 4 |
 | Not Verified | 1 |
-| Not Started | 11 |
+| Not Started | 10 |
 | **Total** | **44** |
 
 > This repository is updated continuously during the course. A lab is marked **Completed** only when its README is backed by verified evidence; **Partially Documented** and **Not Verified** labs still lack key screenshots. Each lab's own README holds the authoritative status.
@@ -80,7 +80,7 @@ Lab IDs follow the course curriculum numbering. Where the original Cisco activit
 | 8.3.1.2 | [Skills Integration Challenge](ccna2-routing-switching/06-dhcp-and-nat/8.3.1.2-skills-integration-challenge/README.md) | DHCP and NAT | Completed (100/100) |
 | 9.1.2.6 | [Investigating NAT Operation](ccna2-routing-switching/06-dhcp-and-nat/9.1.2.6-investigating-nat-operation/README.md) | DHCP and NAT | Completed |
 | 9.2.1.4 | [Configuring Static NAT](ccna2-routing-switching/06-dhcp-and-nat/9.2.1.4-configuring-static-nat/README.md) | DHCP and NAT | Completed (100/100) |
-| 9.2.2.5 | [Configuring Dynamic NAT](ccna2-routing-switching/06-dhcp-and-nat/9.2.2.5-configuring-dynamic-nat/README.md) | DHCP and NAT | Not Started |
+| 9.2.2.5 | [Configuring Dynamic NAT](ccna2-routing-switching/06-dhcp-and-nat/9.2.2.5-configuring-dynamic-nat/README.md) | DHCP and NAT | Completed (100/100) |
 | 9.2.3.6 | [Implementing Static and Dynamic NAT](ccna2-routing-switching/06-dhcp-and-nat/9.2.3.6-implementing-static-and-dynamic-nat/README.md) | DHCP and NAT | Not Started |
 | 9.2.4.4 | [Configuring Port Forwarding on a Wireless Router](ccna2-routing-switching/06-dhcp-and-nat/9.2.4.4-configuring-port-forwarding-on-a-wireless-router/README.md) | DHCP and NAT | Not Started |
 | 9.3.1.4 | [Verifying and Troubleshooting NAT Configurations](ccna2-routing-switching/06-dhcp-and-nat/9.3.1.4-verifying-and-troubleshooting-nat-configurations/README.md) | DHCP and NAT | Not Started |
