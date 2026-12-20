@@ -29,15 +29,16 @@ The lab inventory covers the following topics. Progress on each lab is tracked i
 
 ## Lab Progress
 
-**Completed 9 / 44**
+**Completed 23 / 44**
 
 | Status | Labs |
 |---|---|
-| Completed | 9 |
+| Completed | 23 |
 | In Progress | 1 |
-| Partially Documented | 1 |
+| Partially Completed | 2 |
+| Partially Documented | 4 |
 | Not Verified | 1 |
-| Not Started | 32 |
+| Not Started | 13 |
 | **Total** | **44** |
 
 > This repository is updated continuously during the course. A lab is marked **Completed** only when its README is backed by verified evidence; **Partially Documented** and **Not Verified** labs still lack key screenshots. Each lab's own README holds the authoritative status.
@@ -58,9 +59,9 @@ Lab IDs follow the course curriculum numbering. Where the original Cisco activit
 | 3.2.1.8 | [Configuring RIPv2](ccna2-routing-switching/02-routing/3.2.1.8-configuring-ripv2/README.md) | Routing | Not Verified |
 | 5.2.1.4 | [Configuring SSH](ccna2-routing-switching/03-network-security/5.2.1.4-configuring-ssh/README.md) | Network Security | Partially Documented |
 | 5.2.2.7 | [Configuring Switch Port Security](ccna2-routing-switching/03-network-security/5.2.2.7-configuring-switch-port-security/README.md) | Network Security | Completed (100/100) |
-| 5.2.2.8 | [Troubleshooting Switch Port Security](ccna2-routing-switching/03-network-security/5.2.2.8-troubleshooting-switch-port-security/README.md) | Network Security | Not Started |
-| 5.3.1.2 | [Skills Integration Challenge](ccna2-routing-switching/03-network-security/5.3.1.2-skills-integration-challenge/README.md) | Network Security | Not Started |
-| 6.1.1.5 | [Who Hears the Broadcast](ccna2-routing-switching/04-switching-and-vlans/6.1.1.5-who-hears-the-broadcast/README.md) | Switching and VLANs | Not Started |
+| 5.2.2.8 | [Troubleshooting Switch Port Security](ccna2-routing-switching/03-network-security/5.2.2.8-troubleshooting-switch-port-security/README.md) | Network Security | Partially Documented |
+| 5.3.1.2 | [Skills Integration Challenge](ccna2-routing-switching/03-network-security/5.3.1.2-skills-integration-challenge/README.md) | Network Security | Partially Documented |
+| 6.1.1.5 | [Who Hears the Broadcast](ccna2-routing-switching/04-switching-and-vlans/6.1.1.5-who-hears-the-broadcast/README.md) | Switching and VLANs | Partially Documented |
 | 6.1.2.7 | [Investigating a VLAN Implementation](ccna2-routing-switching/04-switching-and-vlans/6.1.2.7-investigating-a-vlan-implementation/README.md) | Switching and VLANs | Not Started |
 | 6.2.1.7 | [Configuring VLANs](ccna2-routing-switching/04-switching-and-vlans/6.2.1.7-configuring-vlans/README.md) | Switching and VLANs | Not Started |
 | 6.2.2.4 | [Configuring Trunks](ccna2-routing-switching/04-switching-and-vlans/6.2.2.4-configuring-trunks/README.md) | Switching and VLANs | Not Started |
@@ -76,7 +77,7 @@ Lab IDs follow the course curriculum numbering. Where the original Cisco activit
 | 7.3.2.4 | [Troubleshooting Standard IPv4 ACLs](ccna2-routing-switching/05-access-control-lists/7.3.2.4-troubleshooting-standard-ipv4-acls/README.md) | Access Control Lists | Completed (30/30) |
 | 7.4.1.2 | [Skills Integration Challenge](ccna2-routing-switching/05-access-control-lists/7.4.1.2-skills-integration-challenge/README.md) | Access Control Lists | Not Started |
 | 8.1.3.3 | [Configuring DHCPv4 Using Cisco IOS](ccna2-routing-switching/06-dhcp-and-nat/8.1.3.3-configuring-dhcpv4-using-cisco-ios/README.md) | DHCP and NAT | Completed (100/100) |
-| 8.3.1.2 | [Skills Integration Challenge](ccna2-routing-switching/06-dhcp-and-nat/8.3.1.2-skills-integration-challenge/README.md) | DHCP and NAT | Not Started |
+| 8.3.1.2 | [Skills Integration Challenge](ccna2-routing-switching/06-dhcp-and-nat/8.3.1.2-skills-integration-challenge/README.md) | DHCP and NAT | Completed (100/100) |
 | 9.1.2.6 | [Investigating NAT Operation](ccna2-routing-switching/06-dhcp-and-nat/9.1.2.6-investigating-nat-operation/README.md) | DHCP and NAT | Not Started |
 | 9.2.1.4 | [Configuring Static NAT](ccna2-routing-switching/06-dhcp-and-nat/9.2.1.4-configuring-static-nat/README.md) | DHCP and NAT | Not Started |
 | 9.2.2.5 | [Configuring Dynamic NAT](ccna2-routing-switching/06-dhcp-and-nat/9.2.2.5-configuring-dynamic-nat/README.md) | DHCP and NAT | Not Started |
@@ -84,8 +85,8 @@ Lab IDs follow the course curriculum numbering. Where the original Cisco activit
 | 9.2.4.4 | [Configuring Port Forwarding on a Wireless Router](ccna2-routing-switching/06-dhcp-and-nat/9.2.4.4-configuring-port-forwarding-on-a-wireless-router/README.md) | DHCP and NAT | Not Started |
 | 9.3.1.4 | [Verifying and Troubleshooting NAT Configurations](ccna2-routing-switching/06-dhcp-and-nat/9.3.1.4-verifying-and-troubleshooting-nat-configurations/README.md) | DHCP and NAT | Not Started |
 | 9.4.1.2 | [Skills Integration Challenge](ccna2-routing-switching/06-dhcp-and-nat/9.4.1.2-skills-integration-challenge/README.md) | DHCP and NAT | Not Started |
-| 10.1.1.4 | [Map a Network Using CDP](ccna2-routing-switching/07-network-management/10.1.1.4-map-a-network-using-cdp/README.md) | Network Management | Not Started |
-| 10.2.1.4 | [Configure and Verify NTP](ccna2-routing-switching/07-network-management/10.2.1.4-configure-and-verify-ntp/README.md) | Network Management | Not Started |
+| 10.1.1.4 | [Map a Network Using CDP](ccna2-routing-switching/07-network-management/10.1.1.4-map-a-network-using-cdp/README.md) | Network Management | Partially Completed |
+| 10.2.1.4 | [Configure and Verify NTP](ccna2-routing-switching/07-network-management/10.2.1.4-configure-and-verify-ntp/README.md) | Network Management | Partially Completed |
 | 10.2.3.5 | [Configuring Syslog and NTP](ccna2-routing-switching/07-network-management/10.2.3.5-configuring-syslog-and-ntp/README.md) | Network Management | Completed (100/100) |
 | 10.3.1.8 | [Backing Up Configuration Files](ccna2-routing-switching/07-network-management/10.3.1.8-backing-up-configuration-files/README.md) | Network Management | Completed (100/100) |
 | 10.3.3.5 | [Using a TFTP Server to Upgrade a Cisco IOS Image](ccna2-routing-switching/07-network-management/10.3.3.5-using-a-tftp-server-to-upgrade-a-cisco-ios-image/README.md) | Network Management | Not Started |
